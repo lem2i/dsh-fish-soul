@@ -138,6 +138,7 @@ const SAMPLES = {
 	'qq.sendFileMaxMb': 10,
 	'qq.interject.keywords': ['摸鱼'],
 	'qq.interject.watchUins': ['123456'],
+	'qq.autoImage.watchUins': ['123456'],
 	'masterQqUin': '10001',
 	// relay
 	'relay.allowList': ['qq:10001', 'bili:555'],

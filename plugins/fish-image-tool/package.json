@@ -1,0 +1,7 @@
+{
+  "name": "fish-image-tool",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "description": "generate_image / generate_video tools for dsh-fish-soul (OpenAI-compatible image API + Code2Video HTML animation chain)"
+}
